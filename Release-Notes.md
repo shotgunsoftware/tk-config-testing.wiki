@@ -1,5 +1,3 @@
-# Release Notes
-
 **Note:** Releases are tracked as [github releases](https://github.com/shotgunsoftware/tk-config-testing/releases). 
 
 ------------
