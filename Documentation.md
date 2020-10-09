@@ -1,0 +1,1 @@
+For general integration documentation, please see the Shotgun Integrations section over at https://support.shotgunsoftware.com.
